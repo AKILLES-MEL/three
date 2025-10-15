@@ -1,0 +1,21 @@
+{
+  "name": "three-js-scene",
+  "version": "1.0.0",
+  "description": "A basic Three.js and GSAP setup using Vite.",
+  "main": "index.js",
+  "type": "module", 
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": ["threejs", "gsap", "webgl"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.0.0" 
+  },
+  "dependencies": {
+    "gsap": "^3.12.5", 
+    "three": "^0.180.0"
+  }
+}

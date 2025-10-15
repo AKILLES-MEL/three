@@ -1,0 +1,14 @@
+change script in index.html before running 
+
+| Part | Script line                                             |
+| ---- | ------------------------------------------------------- |
+| 1–2  | `<script type="module" src="/main.js"></script>`        |
+| 3    | `<script type="module" src="/part3index.js"></script>` |
+| 4    | `<script type="module" src="/part4index.js"></script>` |
+| 5    | `<script type="module" src="/part5index.js"></script>` |
+
+OPEN VITE IN PROJECT FOLDER on cmd
+EXAMPLE 
+cd "C:\Users\achil\OneDrive\Desktop\three.js"
+
+run in cmd : npm run dev 
